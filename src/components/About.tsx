@@ -56,27 +56,29 @@ export function About() {
                 <dt style={{ color: "var(--muted)" }}>Ubicación</dt>
                 <dd style={{ color: "var(--ink)" }}>{content.location}</dd>
               </div>
-              <div>
-                <dt style={{ color: "var(--muted)" }}>Formación</dt>
-                <dd className="mt-1 space-y-2">
-                  {content.education.map((item) => (
-                    <div key={item.org}>
-                      <div style={{ color: "var(--ink)" }} className="font-medium">
-                        {item.title}
+              {content.education.length > 0 ? (
+                <div>
+                  <dt style={{ color: "var(--muted)" }}>Formación</dt>
+                  <dd className="mt-1 space-y-2">
+                    {content.education.map((item) => (
+                      <div key={item.org}>
+                        <div style={{ color: "var(--ink)" }} className="font-medium">
+                          {item.title}
+                        </div>
+                        <div style={{ color: "var(--teal)" }} className="text-sm">
+                          {item.org}
+                        </div>
+                        <div
+                          className="text-xs"
+                          style={{ color: "var(--muted)" }}
+                        >
+                          {item.when}
+                        </div>
                       </div>
-                      <div style={{ color: "var(--teal)" }} className="text-sm">
-                        {item.org}
-                      </div>
-                      <div
-                        className="text-xs"
-                        style={{ color: "var(--muted)" }}
-                      >
-                        {item.when}
-                      </div>
-                    </div>
-                  ))}
-                </dd>
-              </div>
+                    ))}
+                  </dd>
+                </div>
+              ) : null}
             </dl>
           </aside>
         </div>

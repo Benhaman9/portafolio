@@ -15,7 +15,7 @@ export const commercialContent: SiteContent = {
   skillsNote:
     "Tecnologías utilizadas en mis proyectos, con desarrollo asistido por IA y validación de los resultados.",
   social: {
-    linkedin: content.social.linkedin,
+    linkedin: "",
     github: content.social.github,
   },
   sections: {

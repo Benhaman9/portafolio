@@ -71,14 +71,16 @@ export function Hero({ content = defaultContent }: { content?: SiteContent } = {
         <a href={`mailto:${content.email}`} className="btn-ghost">
           Contáctame
         </a>
-        <a
-          href={content.social.linkedin}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-ghost"
-        >
-          LinkedIn
-        </a>
+        {content.social.linkedin ? (
+          <a
+            href={content.social.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-ghost"
+          >
+            LinkedIn
+          </a>
+        ) : null}
         <a
           href={content.social.github}
           target="_blank"

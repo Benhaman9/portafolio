@@ -62,17 +62,18 @@ export type SiteContent = {
 export const content: SiteContent = {
   name: "Benjamín Alcalde",
   initials: "BA",
+  portrait: "/images/hero-avatar-v2.jpg",
   location: "Santiago, Chile",
   role:
-    "Desarrollo de soluciones digitales y automatización",
+    "Estudiante de Ingeniería Comercial (Universidad de los Andes, ingreso 2026) · tecnología, producto digital y escritura",
   availability:
-    "Disponible para conversar sobre proyectos y colaboraciones.",
+    "Disponibilidad híbrida/presencial; medio tiempo en semestre, tiempo completo en vacaciones",
   shortBio:
-    "Desarrollo herramientas digitales orientadas a simplificar tareas repetitivas, organizar información y mejorar la experiencia de uso. Combino el diseño de producto con la automatización de procesos para transformar necesidades concretas en soluciones funcionales.",
+    "Soy estudiante chileno interesado en tecnología, escritura y en construir herramientas digitales. No programo de memoria: desarrollo con asistencia de IA, automatizo tareas y exploro cómo esas herramientas resuelven problemas de forma práctica.",
   aiFraming:
-    "Mi método de trabajo parte del problema: defino el alcance, diseño un flujo de uso, dirijo el desarrollo con asistencia de inteligencia artificial y valido los resultados. Aquí puedes conocer aplicaciones, integraciones y herramientas que he construido y utilizo en proyectos propios.",
+    "No sé programar como un ingeniero de software: no escribo código “de memoria”. Estudio Ingeniería Comercial y desarrollo productos digitales dirigiendo la idea, la experiencia y el criterio, con asistencia de IA para implementar. Este portafolio muestra cosas reales —apps, APIs, pipelines— que uso de verdad.",
   aiSubtitle:
-    "Convierto necesidades concretas en herramientas digitales que simplifican el trabajo.",
+    "Aprendo construyendo: ideo, dirijo y valido; la IA me ayuda a implementar.",
   projectRoleLine: "Ideé, dirigí y construí con asistencia de IA",
   email: "balcaldegm@gmail.com",
   social: {
@@ -81,7 +82,18 @@ export const content: SiteContent = {
     github: "https://github.com/Benhaman9",
     instagram: "https://www.instagram.com/benja_alcalde/",
   },
-  education: [],
+  education: [
+    {
+      title: "Ingeniería Comercial",
+      org: "Universidad de los Andes",
+      when: "Ingreso 2026",
+    },
+    {
+      title: "Enseñanza media",
+      org: "Colegio Cordillera",
+      when: "Santiago, Chile",
+    },
+  ],
   skills: [
     "JavaScript / Node",
     "Python",
@@ -99,7 +111,7 @@ export const content: SiteContent = {
     "SQLite",
   ],
   skillsNote:
-    "Tecnologías utilizadas en mis proyectos, con desarrollo asistido por IA y validación de los resultados.",
+    "Uso guiado con asistencia de IA: dirijo el diseño y valido el resultado.",
   nav: [
     { id: "sobre", label: "Sobre mí" },
     { id: "proyectos", label: "Proyectos" },
@@ -110,7 +122,7 @@ export const content: SiteContent = {
     projectsTitle: "Proyectos",
     contactTitle: "Contacto",
     contactLead:
-      "¿Tienes un proceso que te gustaría simplificar o una idea de producto digital? Escríbeme para conversar sobre una posible solución.",
+      "¿Quieres conversar sobre un proyecto, una colaboración o una oportunidad? Escríbeme.",
     availabilityLabel: "Disponibilidad",
     techLabel: "Stack",
     statusLabel: "Estado",

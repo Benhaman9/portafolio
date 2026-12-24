@@ -1,6 +1,6 @@
-import { content } from "@/lib/content";
+import { content as defaultContent, type SiteContent } from "@/lib/content";
 
-export function About() {
+export function About({ content = defaultContent }: { content?: SiteContent } = {}) {
   return (
     <section
       id="sobre"

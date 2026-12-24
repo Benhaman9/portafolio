@@ -1,6 +1,6 @@
-import { content } from "@/lib/content";
+import { content as defaultContent, type SiteContent } from "@/lib/content";
 
-export function Contact() {
+export function Contact({ content = defaultContent }: { content?: SiteContent } = {}) {
   const year = new Date().getFullYear();
 
   return (

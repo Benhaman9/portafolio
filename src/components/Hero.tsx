@@ -1,7 +1,7 @@
 import Image from "next/image";
-import { content } from "@/lib/content";
+import { content as defaultContent, type SiteContent } from "@/lib/content";
 
-export function Hero() {
+export function Hero({ content = defaultContent }: { content?: SiteContent } = {}) {
   return (
     <section
       id="inicio"

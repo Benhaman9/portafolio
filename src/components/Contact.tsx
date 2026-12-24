@@ -1,6 +1,6 @@
-import { content as defaultContent, type SiteContent } from "@/lib/content";
+import { content } from "@/lib/content";
 
-export function Contact({ content = defaultContent }: { content?: SiteContent } = {}) {
+export function Contact() {
   const year = new Date().getFullYear();
 
   return (
@@ -28,16 +28,14 @@ export function Contact({ content = defaultContent }: { content?: SiteContent } 
           <a href={`mailto:${content.email}`} className="btn-primary">
             {content.sections.emailCta}
           </a>
-          {content.social.linkedin ? (
-            <a
-              href={content.social.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-ghost"
-            >
-              LinkedIn
-            </a>
-          ) : null}
+          <a
+            href={content.social.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-ghost"
+          >
+            LinkedIn
+          </a>
           <a
             href={content.social.github}
             target="_blank"

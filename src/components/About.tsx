@@ -1,6 +1,6 @@
-import { content as defaultContent, type SiteContent } from "@/lib/content";
+import { content } from "@/lib/content";
 
-export function About({ content = defaultContent }: { content?: SiteContent } = {}) {
+export function About() {
   return (
     <section
       id="sobre"
@@ -56,29 +56,27 @@ export function About({ content = defaultContent }: { content?: SiteContent } = 
                 <dt style={{ color: "var(--muted)" }}>Ubicación</dt>
                 <dd style={{ color: "var(--ink)" }}>{content.location}</dd>
               </div>
-              {content.education.length > 0 ? (
-                <div>
-                  <dt style={{ color: "var(--muted)" }}>Formación</dt>
-                  <dd className="mt-1 space-y-2">
-                    {content.education.map((item) => (
-                      <div key={item.org}>
-                        <div style={{ color: "var(--ink)" }} className="font-medium">
-                          {item.title}
-                        </div>
-                        <div style={{ color: "var(--teal)" }} className="text-sm">
-                          {item.org}
-                        </div>
-                        <div
-                          className="text-xs"
-                          style={{ color: "var(--muted)" }}
-                        >
-                          {item.when}
-                        </div>
+              <div>
+                <dt style={{ color: "var(--muted)" }}>Formación</dt>
+                <dd className="mt-1 space-y-2">
+                  {content.education.map((item) => (
+                    <div key={item.org}>
+                      <div style={{ color: "var(--ink)" }} className="font-medium">
+                        {item.title}
                       </div>
-                    ))}
-                  </dd>
-                </div>
-              ) : null}
+                      <div style={{ color: "var(--teal)" }} className="text-sm">
+                        {item.org}
+                      </div>
+                      <div
+                        className="text-xs"
+                        style={{ color: "var(--muted)" }}
+                      >
+                        {item.when}
+                      </div>
+                    </div>
+                  ))}
+                </dd>
+              </div>
             </dl>
           </aside>
         </div>
